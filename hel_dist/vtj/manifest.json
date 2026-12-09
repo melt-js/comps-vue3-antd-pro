@@ -1,7 +1,7 @@
 {
   "protocol": "melt-vtj/1",
   "package": "@melt-js/comps-vue3-antd-pro",
-  "version": "2026.12.8-2",
+  "version": "2026.12.9-1",
   "library": "MeltCompsVue3AntdPro",
   "assetsLibrary": "MeltCompsVue3AntdProMaterial",
   "components": [
@@ -142,7 +142,7 @@
     "ProConfigProvider",
     "ProLocaleProvider"
   ],
-  "material": "0bcf8d0f0beb8193/material.js",
-  "hel": "0bcf8d0f0beb8193/hel.js",
-  "umd": "0bcf8d0f0beb8193/umd.js"
+  "material": "84f914906652bd50/material.js",
+  "hel": "84f914906652bd50/hel.js",
+  "umd": "84f914906652bd50/umd.js"
 }
